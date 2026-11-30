@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-29 10:52:37.549988",
+    "last_updated": "2026-11-30 12:07:32.365880",
     "india": {
         "andhra_pradesh": {
             "petrol": 109.5,
@@ -47,7 +47,7 @@
             "cng": 80.0
         },
         "himachal_pradesh": {
-            "petrol": 95.13,
+            "petrol": 103.15,
             "diesel": 95.13,
             "cng": 82.0
         },
@@ -117,12 +117,12 @@
             "cng": 82.0
         },
         "tamil_nadu": {
-            "petrol": 107.74,
+            "petrol": 100.5,
             "diesel": 99.55,
             "cng": 84.0
         },
         "telangana": {
-            "petrol": 107.5,
+            "petrol": 103.82,
             "diesel": 103.82,
             "cng": 92.0
         },
@@ -132,7 +132,7 @@
             "cng": 82.0
         },
         "uttar_pradesh": {
-            "petrol": 101.89,
+            "petrol": 94.5,
             "diesel": 95.36,
             "cng": 79.0
         },
