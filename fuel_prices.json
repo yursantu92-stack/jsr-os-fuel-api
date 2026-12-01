@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-30 12:07:32.365880",
+    "last_updated": "2026-12-01 19:47:40.792225",
     "india": {
         "andhra_pradesh": {
             "petrol": 109.5,
@@ -13,17 +13,17 @@
         },
         "assam": {
             "petrol": 105.73,
-            "diesel": 97.23,
+            "diesel": 105.73,
             "cng": 85.0
         },
         "bihar": {
             "petrol": 116.64,
-            "diesel": 104.34,
+            "diesel": 116.64,
             "cng": 88.0
         },
         "chhattisgarh": {
             "petrol": 108.06,
-            "diesel": 101.32,
+            "diesel": 95.5,
             "cng": 80.0
         },
         "delhi": {
@@ -33,7 +33,7 @@
         },
         "goa": {
             "petrol": 103.92,
-            "diesel": 95.81,
+            "diesel": 103.92,
             "cng": 82.0
         },
         "gujarat": {
@@ -52,23 +52,23 @@
             "cng": 82.0
         },
         "jharkhand": {
-            "petrol": 105.67,
-            "diesel": 100.87,
+            "petrol": 99.5,
+            "diesel": 105.67,
             "cng": 85.0
         },
         "karnataka": {
-            "petrol": 102.5,
+            "petrol": 110.93,
             "diesel": 88.5,
             "cng": 82.0
         },
         "kerala": {
             "petrol": 115.34,
-            "diesel": 104.15,
+            "diesel": 115.34,
             "cng": 85.0
         },
         "madhya_pradesh": {
             "petrol": 114.54,
-            "diesel": 99.64,
+            "diesel": 114.54,
             "cng": 90.0
         },
         "maharashtra": {
@@ -107,7 +107,7 @@
             "cng": 82.0
         },
         "rajasthan": {
-            "petrol": 112.66,
+            "petrol": 104.5,
             "diesel": 97.78,
             "cng": 85.0
         },
@@ -117,12 +117,12 @@
             "cng": 82.0
         },
         "tamil_nadu": {
-            "petrol": 100.5,
+            "petrol": 107.74,
             "diesel": 99.55,
             "cng": 84.0
         },
         "telangana": {
-            "petrol": 103.82,
+            "petrol": 115.73,
             "diesel": 103.82,
             "cng": 92.0
         },
@@ -132,7 +132,7 @@
             "cng": 82.0
         },
         "uttar_pradesh": {
-            "petrol": 94.5,
+            "petrol": 101.89,
             "diesel": 95.36,
             "cng": 79.0
         },
@@ -143,7 +143,7 @@
         },
         "west_bengal": {
             "petrol": 113.51,
-            "diesel": 99.82,
+            "diesel": 113.51,
             "cng": 94.82
         }
     },
