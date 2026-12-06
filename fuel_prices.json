@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-05 11:03:43.154903",
+    "last_updated": "2026-12-06 10:45:03.564958",
     "india": {
         "andhra_pradesh": {
             "petrol": 109.5,
@@ -72,7 +72,7 @@
             "cng": 90.0
         },
         "maharashtra": {
-            "petrol": 111.21,
+            "petrol": 97.83,
             "diesel": 97.83,
             "cng": 75.0
         },
@@ -142,7 +142,7 @@
             "cng": 83.0
         },
         "west_bengal": {
-            "petrol": 99.82,
+            "petrol": 113.51,
             "diesel": 99.82,
             "cng": 94.82
         }
