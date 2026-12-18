@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-17 08:46:04.984515",
+    "last_updated": "2026-12-18 08:40:41.071809",
     "india": {
         "andhra_pradesh": {
             "petrol": 109.5,
@@ -13,7 +13,7 @@
         },
         "assam": {
             "petrol": 105.73,
-            "diesel": 105.73,
+            "diesel": 97.23,
             "cng": 85.0
         },
         "bihar": {
@@ -22,7 +22,7 @@
             "cng": 88.0
         },
         "chhattisgarh": {
-            "petrol": 108.06,
+            "petrol": 101.32,
             "diesel": 101.32,
             "cng": 80.0
         },
@@ -122,8 +122,8 @@
             "cng": 84.0
         },
         "telangana": {
-            "petrol": 107.5,
-            "diesel": 95.5,
+            "petrol": 115.73,
+            "diesel": 103.82,
             "cng": 92.0
         },
         "tripura": {
@@ -132,8 +132,8 @@
             "cng": 82.0
         },
         "uttar_pradesh": {
-            "petrol": 94.5,
-            "diesel": 95.36,
+            "petrol": 101.89,
+            "diesel": 101.89,
             "cng": 79.0
         },
         "uttarakhand": {
