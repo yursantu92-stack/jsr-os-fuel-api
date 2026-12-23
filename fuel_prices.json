@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-22 09:25:40.964054",
+    "last_updated": "2026-12-23 09:00:00.821142",
     "india": {
         "andhra_pradesh": {
             "petrol": 109.5,
@@ -17,7 +17,7 @@
             "cng": 85.0
         },
         "bihar": {
-            "petrol": 104.34,
+            "petrol": 116.64,
             "diesel": 104.34,
             "cng": 88.0
         },
@@ -28,7 +28,7 @@
         },
         "delhi": {
             "petrol": 102.12,
-            "diesel": 87.62,
+            "diesel": 102.12,
             "cng": 74.09
         },
         "goa": {
@@ -57,13 +57,13 @@
             "cng": 85.0
         },
         "karnataka": {
-            "petrol": 102.5,
+            "petrol": 110.93,
             "diesel": 88.5,
             "cng": 82.0
         },
         "kerala": {
             "petrol": 115.34,
-            "diesel": 115.34,
+            "diesel": 104.15,
             "cng": 85.0
         },
         "madhya_pradesh": {
@@ -73,7 +73,7 @@
         },
         "maharashtra": {
             "petrol": 111.21,
-            "diesel": 111.21,
+            "diesel": 97.83,
             "cng": 75.0
         },
         "manipur": {
@@ -143,7 +143,7 @@
         },
         "west_bengal": {
             "petrol": 113.51,
-            "diesel": 100.15,
+            "diesel": 99.82,
             "cng": 94.82
         }
     },
